@@ -273,6 +273,7 @@ export default defineConfig({
             'advanced/programmatic-events',
             'advanced/progress-bar',
             'advanced/radial-gradient',
+            'advanced/stock-screener',
           ]
         },
         {
